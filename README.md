@@ -60,6 +60,7 @@ I'm a Computer Science & Engineering graduate and Data Scientist, focused on the
 <!--RECENT_ACTIVITY:START-->
 | Project | What it is | Updated |
 |---|---|---|
+| [**tidysoc**](https://github.com/mugil0095/tidysoc) | Security alert triage | Dec 20 |
 | [**tiebreak**](https://github.com/mugil0095/tiebreak) | Find the cheapest model that is statistically tied with the best on your own data | Dec 4 |
 | [**fresh-replenish**](https://github.com/mugil0095/fresh-replenish) | Fresh-food replenishment for quick-commerce dark stores | Dec 1 |
 | [**Verity-RAG**](https://github.com/mugil0095/Verity-RAG) | Real-time agentic RAG with grounding & hallucination detection | Nov 21 |
