@@ -38,21 +38,21 @@ def write_stats(user, repos):
         (user["created_at"][:4], "On GitHub since"),
         (top, f"Top language · {round(100 * top_n / total)}% of repos"),
     ]
-    palette = ["#7fe0c8", "#ffb86b", "#6fb8ff", "#ff7eb6", "#ffd866"]
+    palette = ["#3fb598", "#ffb224", "#7ea2b5", "#ff9a8b", "#ffd166"]
     out = [
         '<svg width="900" height="226" viewBox="0 0 900 226" xmlns="http://www.w3.org/2000/svg" '
         "font-family=\"'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif\">",
         '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1626"/>'
         '<stop offset="1" stop-color="#12324a"/></linearGradient></defs>',
-        '<rect x="1" y="1" width="898" height="224" rx="18" fill="#0A1311" stroke="rgba(255,255,255,0.12)"/>',
+        '<rect x="1" y="1" width="898" height="224" rx="18" fill="#0b161d" stroke="#26404e"/>',
         '<g transform="translate(24,20)">',
-        '<text x="0" y="12" font-size="10.5" font-family="Consolas, Menlo, monospace" fill="#7fe0c8" letter-spacing="3">LIVE FROM GITHUB</text>',
-        '<circle cx="148" cy="8.5" r="3.5" fill="#7fe0c8"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>',
+        '<text x="0" y="12" font-size="10.5" font-family="Consolas, Menlo, monospace" fill="#3fb598" letter-spacing="3">LIVE FROM GITHUB</text>',
+        '<circle cx="148" cy="8.5" r="3.5" fill="#3fb598"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>',
     ]
     for i, (big, label) in enumerate(tiles):
         x = i * 219
         out.append(
-            f'<rect x="{x}" y="28" width="195" height="92" rx="16" fill="#101C19" stroke="rgba(255,255,255,0.12)"/>'
+            f'<rect x="{x}" y="28" width="195" height="92" rx="16" fill="#13232d" stroke="#26404e"/>'
             f'<text x="{x+22}" y="78" font-size="30" font-weight="700" fill="#fff">{big}</text>'
             f'<text x="{x+22}" y="102" font-size="12" fill="#9fb8b2">{label}</text>'
         )

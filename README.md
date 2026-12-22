@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/header-banner.svg" width="100%" alt="Ilamugil Balasubramaniam. Data Scientist focused on NLP, search and RAG systems. Open to Data Scientist, ML and AI Engineer roles. EN/JA semantic search at Udemy, 96% of answerable questions covered, 73%+ of out-of-domain questions refused, about 150 ms p50 latency."/>
+<img src=".github/header-banner.svg" width="100%" alt="Ilamugil Balasubramaniam. Data Scientist building ML, agents and search systems. Open to Data Scientist, ML and AI Engineer roles. Measured results: 51.0% of security alerts closed by a model with 0.78% of real attacks missed, 56% lower simulated ordering cost, a learned hallucination guard at 0.891 AUROC, and EN/JA semantic search work at Udemy."/>
 
 <a href="https://www.linkedin.com/in/ilamugil-balasubramaniam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/mugil0095"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -16,9 +16,9 @@
 
 ### 👋 About Me
 
-I'm a Computer Science & Engineering graduate and Data Scientist, focused on the retrieval layer of applied NLP — semantic search, ranking, and the RAG pipelines that sit behind AI assistants. I like turning messy, unstructured data into something a product can query reliably in real time. Right now I'm building and shipping end-to-end AI projects: model-selection tooling, multi-agent planners, and an AI resume & LinkedIn reviewer.
+I'm a Computer Science & Engineering graduate and Data Scientist. I build ML and AI systems end to end: models that grade and forecast, agents that explain, and retrieval that knows when to say it does not know. My background is the retrieval layer of applied NLP (semantic search, ranking, RAG), and I like turning messy, unstructured data into something a product can query reliably in real time. Every project here reports its measured results and where it falls short.
 
-<img src=".github/now.svg" width="100%" alt="Building tiebreak, Callio and VerityRAG. Open to Data Scientist, ML and AI Engineer roles, hybrid and remote, with visa sponsorship. Ask me about RAG, semantic search, embeddings, Elasticsearch ranking and Airflow ETL."/>
+<img src=".github/now.svg" width="100%" alt="Building TidySOC, fresh-replenish and VerityRAG: models that decide, agents that explain, and people who approve. Open to Data Scientist, ML and AI Engineer roles, hybrid and remote in India and abroad, with visa sponsorship. Ask me about RAG, semantic search, Elasticsearch ranking, Airflow ETL, forecasting and LangGraph agents with approvals."/>
 
 <img src=".github/divider.svg" width="100%" alt=""/>
 
@@ -26,21 +26,25 @@ I'm a Computer Science & Engineering graduate and Data Scientist, focused on the
 
 <div align="center">
 
-<a href="https://github.com/mugil0095/Verity-RAG"><img src=".github/card-verity.svg" width="100%" alt="VerityRAG: real-time agentic RAG with grounding and hallucination detection. 96% of answerable questions covered, 73%+ of out-of-domain questions refused, p50 latency about 150 ms, 58 tests."/></a>
+<a href="https://github.com/mugil0095/tidysoc"><img src=".github/card-tidysoc.svg" width="100%" alt="TidySOC: security alert triage where a model grades incidents, AI agents investigate and a person approves every action. Macro-F1 0.909 on 303,220 test incidents; 51.0% of incidents closed by the model with 0.78% of real attacks closed in error; 30 of 30 prompt injections handled. Weak on organisations it has never seen (macro-F1 0.573). Live demo on Hugging Face Spaces."/></a>
 
-<a href="https://github.com/mugil0095/tiebreak"><img src=".github/card-tiebreak.svg" width="100%" alt="tiebreak: finds the cheapest model that is statistically tied with the best on your own data"/></a>
+<a href="https://github.com/mugil0095/fresh-replenish"><img src=".github/card-fresh.svg" width="100%" alt="fresh-replenish: fresh-food ordering for quick-commerce dark stores. Ordering by cost instead of forecast accuracy cut simulated waste and lost-sales cost by 56% on a held-out week; 62% more demand recovered on stockout days; LightGBM WAPE 32.5%, Chronos-2 33.3%."/></a>
 
-<a href="https://github.com/mugil0095/ai-travel-planner"><img src=".github/card-travel.svg" width="32%" alt="AI Travel Planner: multi-agent LangGraph planner with human review"/></a>
-<img src=".github/card-callio.svg" width="32%" alt="Callio: resume and LinkedIn review with job-description matching and cover letters"/>
-<a href="https://github.com/mugil0095/Realtime-Drowsiness-Identification-Based-on-Eye-State-Analysis"><img src=".github/card-drowsiness.svg" width="32%" alt="Realtime drowsiness detection from eye state, most starred project"/></a>
+<a href="https://github.com/mugil0095/Verity-RAG"><img src=".github/card-verity.svg" width="49%" alt="VerityRAG: agentic RAG that refuses to guess. 93.3% coverage on answerable questions, 77.3% abstained on questions from unseen topics, p50 query latency about 58 ms, and a learned hallucination guard at 0.891 AUROC versus 0.635 for the heuristic."/></a>
+<a href="https://github.com/mugil0095/tiebreak"><img src=".github/card-tiebreak.svg" width="49%" alt="tiebreak: finds the cheapest model that is statistically tied with the best. A real run on 300 AG News headlines: Gemini 3.5 Flash-Lite 0.884 macro-F1, Gemini 3.1 Flash-Lite 0.846, logistic regression 0.692; about 876 more rows needed to settle the 3.1 comparison."/></a>
 
-🌐 **Live:** [VerityRAG demo](https://verityrag.streamlit.app/) &nbsp;·&nbsp; [tiebreak site](https://mugil0095.github.io/tiebreak/)
+<a href="https://github.com/mugil0095/harbor-retention-engine"><img src=".github/card-harbor.svg" width="32%" alt="Harbor: customer-retention decision engine combining churn risk, uplift modeling and CUPED on synthetic data."/></a>
+<img src=".github/card-callio.svg" width="32%" alt="Callio: resume and LinkedIn review with job-description matching and cover letters. Private repo."/>
+<a href="https://github.com/mugil0095/Realtime-Drowsiness-Identification-Based-on-Eye-State-Analysis"><img src=".github/card-drowsiness.svg" width="32%" alt="Realtime drowsiness detection from eye state, most starred project."/></a>
+
+🌐 **Live:** [TidySOC](https://mugil3007-tidysoc.hf.space) &nbsp;·&nbsp; [fresh-replenish demo video](https://github.com/mugil0095/fresh-replenish/releases/tag/v1.0.0) &nbsp;·&nbsp; [tiebreak site](https://mugil0095.github.io/tiebreak/) &nbsp;·&nbsp; [VerityRAG demo](https://verityrag.streamlit.app/) <sub>(sleeps when idle; click once to wake it)</sub>
 
 </div>
 
 <details>
 <summary><b>More projects</b></summary>
 
+- 🧭 [AI Travel Planner](https://github.com/mugil0095/ai-travel-planner) — take-home assignment: LangGraph agents plan a trip, a person approves, rejects or modifies it, and SQLite checkpoints keep runs resumable.
 - 🤖 [ATS Resume Analyzer — Gemini](https://github.com/mugil0095/ATS-Optimized-Resume-Analyzer-using-Gemini-Model) — scores resumes for ATS compatibility with Google's Gemini model and suggests targeted improvements.
 - 🩺 [Gesture-Based Sterile Radiology Browser](https://github.com/mugil0095/A-Gesture-Based-Tool-For-Sterile-Browsing-Of-Radiology-Images) — touchless, gesture-controlled browsing of radiology images for sterile settings.
 - 📄 [PDF Chatbot](https://github.com/mugil0095/PDF-Chatbot) — retrieval-based chatbot that answers questions directly from uploaded PDFs.
