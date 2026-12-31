@@ -65,9 +65,9 @@ I'm a Computer Science & Engineering graduate and Data Scientist. I build ML and
 | Project | What it is | Updated |
 |---|---|---|
 | [**tidysoc**](https://github.com/mugil0095/tidysoc) | Security alert triage | Dec 30 |
+| [**tiebreak**](https://github.com/mugil0095/tiebreak) | Find the cheapest model that is statistically tied with the best on your own data | Dec 30 |
+| [**fresh-replenish**](https://github.com/mugil0095/fresh-replenish) | Fresh-food replenishment for quick-commerce dark stores | Dec 30 |
 | [**Verity-RAG**](https://github.com/mugil0095/Verity-RAG) | Real-time agentic RAG with grounding & hallucination detection | Dec 25 |
-| [**fresh-replenish**](https://github.com/mugil0095/fresh-replenish) | Fresh-food replenishment for quick-commerce dark stores | Dec 24 |
-| [**tiebreak**](https://github.com/mugil0095/tiebreak) | Find the cheapest model that is statistically tied with the best on your own data | Dec 4 |
 | [**ai-travel-planner**](https://github.com/mugil0095/ai-travel-planner) | Multi-agent travel planner | Oct 26 |
 <!--RECENT_ACTIVITY:END-->
 
